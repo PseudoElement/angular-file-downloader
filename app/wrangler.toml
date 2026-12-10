@@ -1,9 +1,7 @@
-"$schema" = "node_modules/wrangler/config-schema.json"
 name = "angular-file-downloader"
-main = "./dist/app/main.js"
 upload_source_maps = true
 compatibility_date = "2026-12-10"
 
 [assets]
-binding = "ASSETS"
 directory = "./dist/app"
+not_found_handling = "single-page-application"
